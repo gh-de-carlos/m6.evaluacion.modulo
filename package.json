@@ -1,0 +1,23 @@
+{
+  "name": "m6.evaluacion.modulo",
+  "version": "1.0.0",
+  "description": "Imagina que eres parte de un equipo de desarrollo que trabaja en la creación de una aplicación web simple para gestionar información de productos de una tienda en línea. Esta aplicación debe permitir a los usuarios ver productos y agregar algunos datos relacionados, como el nombre, la descripción y el precio. Además, debes asegurarte de que los datos de los productos sean almacenados de manera persistente y puedan ser recuperados incluso después de reiniciar el servidor.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "body-parser": "^2.2.1",
+    "ejs": "^3.1.10",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
